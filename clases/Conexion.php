@@ -16,7 +16,7 @@ require_once $_SERVER['DOCUMENT_ROOT'] . "/crud_php/vendor/autoload.php";
                                     $password . "@". 
                                     $servidor .":". 
                                     $puerto ."/". 
-                                    $BD;
+                                    $BD=B221190101;
                 $cliente = new MongoDB\Client($cadenaConexion);
                 return $cliente->selectDatabase($BD);
            } catch (\Throwable $th) {
